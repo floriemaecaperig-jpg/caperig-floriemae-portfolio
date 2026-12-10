@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Florie Mae Caperig | IT Student, Aspiring Software Developer, Student Leader",
+    "description": "Portfolio of Florie Mae Caperig, a third-year BSIT student at Caraga State University passionate about software development, web systems, and purposeful leadership."
+  },
+  "sections": {
+    "about": { "title": "About me", "navLabel": "About" },
+    "skills": {
+      "title": "Skills and tools",
+      "navLabel": "Skills",
+      "intro": "What I have studied, what I am still building, and what I already use day to day."
+    },
+    "projects": {
+      "title": "Selected work",
+      "navLabel": "Projects",
+      "intro": "Academic, innovation, and organizational projects. Choose a category to filter the list.",
+      "filterLabel": "Filter projects by category"
+    },
+    "education": { "title": "Education", "navLabel": "Education" },
+    "contact": {
+      "title": "Let's Build Something",
+      "navLabel": "Contact",
+      "intro": "Open to learning opportunities, collaborations, and student-leadership projects. Email is the fastest way to reach me.",
+      "socialsHeading": "Find me online"
+    }
+  },
+  "personalInfo": {
+    "fullName": "Florie Mae Caperig",
+    "brand": "Florie.",
+    "role": "IT Student | Aspiring Software Developer | Student Leader",
+    "location": "Caraga State University · Butuan City, Philippines",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait of Florie Mae Caperig",
+    "headline": "Building solutions through technology, leading with purpose.",
+    "subheadline": "Creating opportunities through innovation — third-year BSIT student at Caraga State University passionate about software development, web systems, and purposeful leadership.",
+    "primaryCta": { "text": "Explore Projects", "link": "#projects" },
+    "secondaryCta": { "text": "About Me", "link": "#about" },
+    "email": "floriecaperig@gmail.com",
+    "badgeText": "PURPOSEFUL LEADERSHIP • INNOVATION • ",
+    "cornerNotes": {
+      "left": "Caraga State University • Class of 2028",
+      "right": "Less complexity. More meaningful impact."
+    },
+    "about": [
+      "Hey! I'm Florie Mae Caperig, a third-year Information Technology student leader at Caraga State University, Philippines.",
+      "I am an aspiring IT professional with a growing interest in software development, web technologies, database management, and emerging technologies. I enjoy exploring how technology can be transformed into practical solutions that address real-world problems.",
+      "Beyond the technical side, I have developed a strong foundation in leadership, organizational management, financial accountability, and collaborative project execution through my involvement in student organizations and university-wide initiatives.",
+      "My experiences have taught me that growth happens beyond the classroom. From leading student initiatives and managing organizational responsibilities to participating in startup development and innovation activities, I continuously seek opportunities that challenge me to learn, adapt, and create meaningful impact.",
+      "I believe in continuous learning, purposeful leadership, and using technology to make a difference. I'm not just learning how technology works; I'm learning how to use it to create something meaningful."
+    ]
+  },
+  "heroHighlights": [
+  { "title": "Build", "subtitle": "Web projects, front end to back end", "badge": "01" },
+  { "title": "Lead", "subtitle": "Purpose-driven student initiatives", "badge": "02" },
+  { "title": "Innovate", "subtitle": "Design thinking & startup concepts", "badge": "03" },
+  { "title": "Connect", "subtitle": "REST APIs & relational databases", "badge": "04" }
+ ],
+  "heroCallouts": [
+    { "label": "Based in", "text": "Butuan City, Philippines" },
+    { "label": "Class of", "text": "2028 · BSIT" }
+  ],
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/floriemaecaperig-jpg" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/florie-mae-caperig-3854b12b6" }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University (CSU)",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "academicLevel": "Third Year",
+      "expectedGraduation": "2028",
+      "location": "Butuan City, Agusan del Norte, Philippines",
+      "description": "Pursuing a degree in Information Technology with academic exposure to programming, software engineering, web development, database systems, networking, and emerging technologies."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming",
+      "items": [
+        { "name": "Python", "level": "Academic experience" },
+        { "name": "JavaScript", "level": "Currently developing" },
+        { "name": "PHP", "level": "Academic experience" }
+      ]
+    },
+    {
+      "category": "Web Development",
+      "items": [
+        { "name": "HTML", "level": "Academic experience" },
+        { "name": "CSS", "level": "Academic experience" },
+        { "name": "JavaScript", "level": "Currently developing" },
+        { "name": "Nuxt.js", "level": "Academic experience" }
+      ]
+    },
+    {
+      "category": "Backend Development",
+      "items": [
+        { "name": "PHP", "level": "Academic experience" },
+        { "name": "NestJS", "level": "Currently developing" }
+      ]
+    },
+    {
+       "category": "Database",
+       "items": [
+        { "name": "SQL", "level": "Academic experience" },
+        { "name": "Relational Database Concepts", "level": "Academic experience" },
+        { "name": "MySQL", "level": "Academic experience" }
+     ]
+   },
+    {
+      "category": "API Development",
+      "items": [
+        { "name": "REST APIs", "level": "Academic experience" },
+        { "name": "Postman", "level": "Academic experience" }
+      ]
+    },
+    {
+      "category": "Development Tools",
+      "items": [
+        { "name": "Visual Studio Code", "level": "Academic experience" },
+        { "name": "Git", "level": "Academic experience" },
+        { "name": "GitHub", "level": "Academic experience" }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        { "name": "Cisco Learning Resources (certificates earned)", "level": "Academic experience" },
+        { "name": "Software Engineering", "level": "Academic experience" },
+        { "name": "UI/Component Development", "level": "Academic experience" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Home Base - Startup Concept",
+      "category": "Innovation",
+      "description": "A web-based boarding house and dormitory management platform designed to streamline room management, tenant records, billing, payment verification, announcements, and maintenance reporting.",
+      "image": "images/project1.png",
+      "imageAlt": "Home Base startup concept project preview",
+      "technologies": ["Design Thinking", "Value Proposition Canvas", "Lean Canvas", "Startup Development"],
+      "link": "https://www.figma.com/make/gvGbBVN207FszJXlicHBFq/Home-Base?fullscreen=1&t=y30lcDG5HMl07R1x-1&code-node-id=0-6"
+    },
+    {
+      "title": "Caraga Explore",
+      "category": "Frontend & Web Development",
+      "description": "A Nuxt.js-based tourism discovery platform designed to showcase the natural wonders, cultural attractions, and travel destinations of the Caraga Region. It features destination exploration, search functionality, favorites, and travel planning interfaces.",
+      "image": "images/project2.png",
+      "imageAlt": "Caraga Explore tourism website homepage preview",
+      "technologies": ["Nuxt.js", "Vue.js", "JavaScript", "HTML5", "CSS3"],
+      "link": "https://www.figma.com/make/HwRuZgeSHQzbNnyT1jmKB8/Caraga-Explore?fullscreen=1&t=RYTVYvOQoTvQePg2-1&code-node-id=0-6"
+    },
+    {
+      "title": "EPILog",
+      "category": "Systems & Leadership",
+      "description": "EPILog (Electronic Payment Information Logging System) is a web-based payment management system developed for the CCISLSG Fiscal Committee of Caraga State University. It streamlines student payment recording through automated control number generation, digital receipt generation, transaction monitoring, and student payment verification, promoting efficient recordkeeping, transparency, and financial accountability.",
+      "image": "images/project3.png",
+      "imageAlt": "EPILog project preview",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "XAMPP"
+  ],
+  "link": "https://www.figma.com/make/S8kHJLCIcu6hygutvMUXKB/EPILog?fullscreen=1&t=nNQN1hMfwpGuwHHG-1&code-node-id=0-9"
+    },
+    {
+      "title": "Interactive Calculator",
+      "category": "Web Development",
+      "description": "A functional web-based calculator developed as an academic activity, featuring basic arithmetic operations, decimal number support, error handling, and interactive button functionality using JavaScript DOM manipulation and event handling.",
+      "image": "images/project4.png",
+      "imageAlt": "Interactive calculator project preview",
+      "technologies": ["HTML", "CSS", "JavaScript", "DOM Manipulation", "Event Handling"],
+      "link": "https://floriemaecaperig-jpg.github.io/Interactive-Calculator/"
+    },
+    {
+      "title": "SideKonek",
+      "category": "Startup & Product Design",
+      "description": "A verified, hyper-local community marketplace connecting Butuan City households, skilled workers, and students for neighborhood gigs, pasugo errands, and local meetups.",
+      "image": "images/project5.png",
+      "imageAlt": "SideKonek interactive map and local gig marketplace preview",
+      "technologies": ["UI/UX Prototyping","Hyper-Local Marketplace","Map-Based Discovery","User Research"],
+  "link": "https://sites.google.com/carsu.edu.ph/sidekonekcommunityside-hustlem/full-page-embed"
+    }
+  ],
+  "footer": {
+    "text": "© {year} Florie Mae Caperig. Built with curiosity, driven by purpose."
+  }
+}
